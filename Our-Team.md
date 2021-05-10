@@ -1,3 +1,3 @@
 - [Roles](https://github.com/codestates/PetGuru-client/wiki/Roles)
 
-- Rules
+- [Rules](https://github.com/codestates/PetGuru-client/wiki/--Rules)
