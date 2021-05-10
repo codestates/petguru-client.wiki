@@ -102,7 +102,7 @@
 <div markdown="1">       
 
 <ul>
-  <li>Github: </li>
+  <li>Github: <a href="https://github.com/jungpadak" target="_blank"><img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=Github&logoColor=white"/></a></li>
   <li>Position: 백엔드</li>
   <li>Stack: </li>
     <details>
