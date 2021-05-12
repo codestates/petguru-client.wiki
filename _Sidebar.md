@@ -6,7 +6,7 @@
   - [Roles 🤝](https://github.com/codestates/PetGuru-client/wiki/Roles)
   - [Rules 🤞](https://github.com/codestates/PetGuru-client/wiki/Rules)
   - [회의록 ✍️](https://github.com/codestates/PetGuru-client/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [TIL]()
+  - [TIL](https://github.com/codestates/PetGuru-client/wiki/TIL)
 * SR
   - [Flow Chart 📈](https://github.com/codestates/PetGuru-client/wiki/Flow-Chart-%F0%9F%93%88)
   - [Wire Frame 📝](https://github.com/codestates/PetGuru-client/wiki/WireFrame-&-StoryBoard-%F0%9F%93%9D)
