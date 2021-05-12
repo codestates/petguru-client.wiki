@@ -4,8 +4,8 @@
 - 개인 사정으로 TIL을 작성하지 못할 경우 다음 TIL에 최선을 다합니다.
 
 
-[김광석](https://github.com/codestates/PetGuru-client/wiki/%EA%B9%80%EA%B4%91%EC%84%9D)
-[손영산](https://github.com/codestates/PetGuru-client/wiki/%EC%86%90%EC%98%81%EC%82%B0)
-[김슬안](https://github.com/codestates/PetGuru-client/wiki/%EA%B9%80%EC%8A%AC%EC%95%88)
-[정승준](https://github.com/codestates/PetGuru-client/wiki/%EC%A0%95%EC%8A%B9%EC%A4%80)
+### [김광석](https://github.com/codestates/PetGuru-client/wiki/%EA%B9%80%EA%B4%91%EC%84%9D)
+### [손영산](https://github.com/codestates/PetGuru-client/wiki/%EC%86%90%EC%98%81%EC%82%B0)
+### [김슬안](https://github.com/codestates/PetGuru-client/wiki/%EA%B9%80%EC%8A%AC%EC%95%88)
+### [정승준](https://github.com/codestates/PetGuru-client/wiki/%EC%A0%95%EC%8A%B9%EC%A4%80)
 
