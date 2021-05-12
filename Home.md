@@ -9,6 +9,10 @@
 
 ## Stack
 
+## FrontEnd
+
+## BackEnd
+
 
 ## Member Info
 |팀원|담당|이메일|
