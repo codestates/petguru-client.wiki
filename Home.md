@@ -6,3 +6,12 @@
 #### PetGuru의 검증된 전문 훈련사와 오랜 경험을 가진 선배 반려인분들이 답을 줄 거에요!
 
 ## LOGO
+
+
+## Member Info
+|팀원|담당|이메일|
+|:-:|:-:|:-:|
+|김광석|FrontEnd||
+|손영산|FrontEnd|sonyeongsan@gmail.com|
+|김슬안|BackEnd|sakim5027@gmail.com|
+|정승준|BackEnd|junapossible@gmail.com|
