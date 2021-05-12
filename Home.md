@@ -7,6 +7,8 @@
 
 ## LOGO
 
+## Stack
+
 
 ## Member Info
 |팀원|담당|이메일|
