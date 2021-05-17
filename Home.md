@@ -9,10 +9,12 @@
 
 ## Stack
 
+# 기능 플로우
 ## FrontEnd
+- 수정 후 첨부 예정
 
 ## BackEnd
-
+- 수정 후 첨부 예정
 
 ## Member Info
 |팀원|담당|이메일|
