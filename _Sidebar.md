@@ -3,6 +3,7 @@
 * [Home](https://github.com/codestates/PetGuru-client/wiki)
   - Stack
 * Our Team
+  - [Requirements 🔥](https://github.com/codestates/PetGuru-client/wiki/Requirements)
   - [Roles 🤝](https://github.com/codestates/PetGuru-client/wiki/Roles)
   - [Rules 🤞](https://github.com/codestates/PetGuru-client/wiki/Rules)
   - [회의록 ✍️](https://github.com/codestates/PetGuru-client/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
