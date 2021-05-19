@@ -1,3 +1,5 @@
+[이슈카드 아키텍처](https://github.com/codestates/PetGuru-client/wiki/%EC%9D%B4%EC%8A%88%EC%B9%B4%EB%93%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+
 # Bare minimum requirements
 
 ## Features
