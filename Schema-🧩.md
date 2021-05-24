@@ -4,7 +4,8 @@
 
 https://dbdiagram.io/d/6098c14ab29a09603d141ced      
 
-<a href="https://ibb.co/YRRJmNM"><img src="https://i.ibb.co/JBB8Vc4/Schema.png" alt="Schema" border="0"></a>
+![PetGuru DB Diagram_rev2](https://user-images.githubusercontent.com/63489719/119335460-06103e00-bc52-11eb-88ae-e3a3a77a933a.png)
+
 
 </div>
 </details>
