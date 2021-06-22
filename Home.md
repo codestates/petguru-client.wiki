@@ -32,11 +32,8 @@
 
 
 # 기능 플로우
-## FrontEnd
-- 수정 후 첨부 예정
 
-## BackEnd
-- 수정 후 첨부 예정
+[플로우 차트](https://github.com/codestates/PetGuru-client/wiki/Flow-Chart-%F0%9F%93%88)
 
 ## Member Info
 |팀원|담당|이메일|
