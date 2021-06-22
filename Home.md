@@ -23,11 +23,11 @@
 
 
 ### 👨‍💻 Back-end Stack
-<img src="https://img.shields.io/badge/Node.js-E34F26?style=flat-square&logo=Node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-21A7B0?style=flat-square&logo=Express&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySql-A81FCE?style=flat-square&logo=sql&logoColor=white"/>
-
-
+<img src="https://img.shields.io/badge/Node.js-FF0000?style=flat-square&logo=Node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-1300FF?style=flat-square&logo=Express&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-A81FCE?style=flat-square&logo=MySQL&logoColor=white"/>
+<img src="https://img.shields.io/badge/JWT-A81FCE?style=flat-square&logo=JSON Web Tokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/EC2-A81FCE?style=flat-square&logo=Amazon AWS&logoColor=white"/>
 
 
 
