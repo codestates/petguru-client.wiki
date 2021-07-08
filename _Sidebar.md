@@ -5,7 +5,7 @@
 
 ***Team:PetGuru***
 ---
-
+* [Member](주소)
 
 
 * [Home](https://github.com/codestates/PetGuru-client/wiki)
