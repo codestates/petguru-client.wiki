@@ -6,7 +6,7 @@
 #### PetGuru의 검증된 전문 훈련사와 오랜 경험을 가진 선배 반려인분들이 답을 줄 거에요!
 
 ## LOGO
-
+<img src="https://i.imgur.com/2osWGnj.png"/>
 ## Stack
 
 ### 🚀 Front-end Stack
