@@ -2,7 +2,7 @@
 ---
 * [Stack](주소)
 * [Flow Chart 📈](https://github.com/codestates/PetGuru-client/wiki/Flow-Chart-%F0%9F%93%88)
-* [Wire Frame 📝](https://github.com/codestates/PetGuru-client/wiki/WireFrame-&-StoryBoard-%F0%9F%93%9D)
+* [Story Board 📝](https://github.com/codestates/PetGuru-client/wiki/WireFrame-&-StoryBoard-%F0%9F%93%9D)
 * [Schema 🧩](https://github.com/codestates/PetGuru-client/wiki/Schema-%F0%9F%A7%A9)
 * [API 📒](https://github.com/codestates/PetGuru-client/wiki/PetGuru-API-%F0%9F%93%92)
 
