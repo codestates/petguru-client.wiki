@@ -9,7 +9,7 @@
 
 ***Team:PetGuru***
 ---
-* [Member](주소)
+* [Member🤙🏻](https://github.com/codestates/petguru-client/wiki/member)
 * [Requirements 🔥](https://github.com/codestates/PetGuru-client/wiki/Requirements)
 * [Roles 🤝](https://github.com/codestates/PetGuru-client/wiki/Roles)
 * [Rules 🤞](https://github.com/codestates/PetGuru-client/wiki/Rules)
