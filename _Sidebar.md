@@ -1,6 +1,6 @@
 ***About Project***
 ---
-* [PetGuru](주소)
+* [PetGuru](https://github.com/codestates/petguru-client/wiki/Petguru)
 * [Stack](주소)
 
 ***Team:PetGuru***
