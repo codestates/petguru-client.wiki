@@ -1,4 +1,8 @@
-**Wiki**
+***About Project***
+---
+* PetGuru
+* Stack
+
 
 * [Home](https://github.com/codestates/PetGuru-client/wiki)
   - Stack
