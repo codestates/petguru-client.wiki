@@ -1,5 +1,5 @@
 # Project: PetGuru
-### 🚀 Front-end Stack
+### Front-end Stack
 <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=HTML5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS-3FB7C1?style=flat-square&logo=CSS3&logoColor=white"/>
 <img src="https://img.shields.io/badge/Next.js-771FCE?style=flat-square&logo=Next.js&logoColor=white"/>
@@ -12,7 +12,7 @@
 
 
 
-### 👨‍💻 Back-end Stack
+### Back-end Stack
 <img src="https://img.shields.io/badge/Node.js-FF0000?style=flat-square&logo=Node.js&logoColor=white"/>
 <img src="https://img.shields.io/badge/Express-1300FF?style=flat-square&logo=Express&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-A81FCE?style=flat-square&logo=MySQL&logoColor=white"/>
