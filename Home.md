@@ -1,6 +1,6 @@
 # Project: PetGuru
 ## LOGO
-<img src="https://i.imgur.com/2osWGnj.png"/>
+<img src="https://i.imgur.com/Bd10AoZ.png"/>
 
 ## About
 #### 너와 이야기를 나눌 수 있으면 얼마나 좋을까.
