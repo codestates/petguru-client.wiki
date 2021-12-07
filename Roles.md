@@ -11,21 +11,14 @@
 
 ***
 
-### 프론트
-
-***
-
-
-***
-
-### 백엔드
+### Front-end
 
 ***
 
 </div>
 
 <details>
-<summary>김광석</summary>
+<summary>Kwangseok Kim</summary>
 <div markdown="1">       
 
 <ul>
@@ -48,7 +41,7 @@
 </details>
 
 <details>
-<summary>손영산</summary>
+<summary>Youngsan Son</summary>
 <div markdown="1">       
 
 <ul>
@@ -67,11 +60,18 @@
 </div>
 </details>
 
+
+***
+
+### Back-end
+
+***
+
 </div>
-</details>
+
 
 <details>
-<summary>김슬안</summary>
+<summary>Seul An Kim</summary>
 <div markdown="1">       
 
 <ul>
@@ -79,7 +79,7 @@
   <li>Position: Back-end</li>
   <li>Stack: Node.js / Express.js / MySQL / AWS EC2 / AWS RDS / SequleizeORM / JWT / pm2 / multer / multer-S3</li>
     <details>
-  <summary>Contribution</summary>
+  <li>Contribution</li>
 
 **[ Team Collaboration (SR) ]**
 
@@ -134,7 +134,7 @@
 </details>
 
 <details>
-<summary>정승준</summary>
+<summary>Seungjun Jeong</summary>
 <div markdown="1">       
 
 <ul>
