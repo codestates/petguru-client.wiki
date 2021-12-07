@@ -1,5 +1,4 @@
-<details>
-<summary>와이어프레임과 스토리보드</summary>
+<summary>## Wire Frame & Story Board</summary>
 <div markdown="1">       
 
 <img src="https://i.ibb.co/xFPYcjb/image.png" alt="image" border="0">
