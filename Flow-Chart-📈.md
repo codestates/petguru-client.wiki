@@ -1,4 +1,4 @@
-<details>
+
 ## Front-end Flowchart
 <div markdown="1">
 
@@ -7,7 +7,7 @@
 </div>
 </details>
 
-<details>
+
 ## Back-end Flowchart
 <div markdown="1">
 
