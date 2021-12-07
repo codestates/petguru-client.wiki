@@ -1,9 +1,5 @@
-<details>
-<summary>List</summary>
-<div markdown="1">       
 
-***
-<h3>기획</h3>
+<h3>Planning</h3>
 
 ***
 <ul>
@@ -27,7 +23,6 @@
 ***
 
 </div>
-</details>
 
 <details>
 <summary>김광석</summary>
