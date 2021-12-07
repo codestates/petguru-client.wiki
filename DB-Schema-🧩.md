@@ -1,5 +1,4 @@
-<details>
-<summary>스키마</summary>
+## Datebase Schema
 <div markdown="1"> 
 
 https://dbdiagram.io/d/6098c14ab29a09603d141ced      
