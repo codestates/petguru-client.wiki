@@ -1,4 +1,3 @@
-# 주요 기능
 
 ## 회원가입
 <img src="https://i.ibb.co/TkRN0PG/petguru-register.gif" alt="petguru-register" border="0" width="700px">
