@@ -78,7 +78,7 @@
   <li>Github: <a href="https://github.com/sakim5027" target="_blank"><img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=Github&logoColor=white"/></a></li>
   <li>Position: Back-end</li>
   <li>Stack: Node.js / Express.js / MySQL / AWS EC2 / AWS RDS / SequleizeORM / JWT / pm2 / multer / multer-S3</li>
-  <details>
+
   <summary>Contribution</summary>
 
 **[ Team Collaboration (SR) ]**
@@ -124,7 +124,7 @@
   <div markdown="1">       
 
   </div>
-  </details>
+
 </ul>
 
 </div>
