@@ -5,8 +5,9 @@
 * [Story Board 📝](https://github.com/codestates/petguru-client/wiki/Wire-Frame-&-Story-Board-%F0%9F%93%9D)
 * [DB Schema 🧩](https://github.com/codestates/petguru-client/wiki/DB-Schema-%F0%9F%A7%A9)
 * [API 📒](https://github.com/codestates/PetGuru-client/wiki/PetGuru-API-%F0%9F%93%92)
-* [Main Features](https://github.com/codestates/petguru-client/wiki/Main-Features)
 * [Requirements 🔥](https://github.com/codestates/PetGuru-client/wiki/Requirements)
+* [Main Features](https://github.com/codestates/petguru-client/wiki/Main-Features)
+
 
 
 
