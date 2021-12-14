@@ -17,3 +17,9 @@
 <img src="https://img.shields.io/badge/MySQL-A81FCE?style=flat-square&logo=MySQL&logoColor=white"/>
 <img src="https://img.shields.io/badge/JWT-A81FCE?style=flat-square&logo=JSON Web Tokens&logoColor=white"/>
 <img src="https://img.shields.io/badge/EC2-A81FCE?style=flat-square&logo=Amazon AWS&logoColor=white"/>
+
+
+
+# 🛠 Tech stack
+
+![](https://i.ibb.co/NWbVbbM/stack.jpg)
