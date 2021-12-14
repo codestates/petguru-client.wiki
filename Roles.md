@@ -79,7 +79,9 @@
   <li>Position: Back-end</li>
   <li>Stack: Node.js / Express.js / MySQL / AWS EC2 / AWS RDS / SequleizeORM / JWT / pm2 / multer / multer-S3</li>
 
-  <summary>Contribution</summary>
+  <li>Contribution</li>
+
+  <div markdown="2">
 
 **[ Team Collaboration (SR) ]**
 
@@ -121,6 +123,7 @@
     - AWS EC2
     - AWS RDS
     - pm2
+</div>
   <div markdown="1">       
 
   </div>
